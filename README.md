@@ -2,29 +2,32 @@
 
 # Hey, I'm Zaki
 
-Final year CS student at Sheridan College, specializing in Data Analytics. Looking for a co-op or new grad role.
+Computer Science student at Sheridan College, specializing in data analytics. Looking for a Summer 2027 co-op.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-zakiamin.com-FFD700?style=for-the-badge&labelColor=000000)](https://www.zakiamin.com/)
-[![The Repo Exchange](https://img.shields.io/badge/The_Repo_Exchange-Visit_Site-FFD700?style=for-the-badge&labelColor=000000)](https://www.therepo.exchange/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-zakiamin.com-DCEC3A?style=for-the-badge&labelColor=0B0B08)](https://www.zakiamin.com/)
+[![ZoneDocket](https://img.shields.io/badge/ZoneDocket-Visit_site-DCEC3A?style=for-the-badge&labelColor=0B0B08)](https://www.zonedocket.com/)
+[![The Repo Exchange](https://img.shields.io/badge/The_Repo_Exchange-Visit_site-DCEC3A?style=for-the-badge&labelColor=0B0B08)](https://therepo.exchange/)
 
 </div>
 
 ## What I'm working on
 
-**The Repo Exchange (TRX)** - treats GitHub repos like tradable assets. Three services: a Next.js terminal for the frontend, a Node/Express order engine with Postgres row-level locking for matching orders, and a Python worker that ingests repo data. Runs at zero monthly cost, which was half the challenge.
+**[ZoneDocket](https://www.zonedocket.com/)**: every planning hearing near your work, in one Monday email. It reads planning agendas from five GTA towns into one schema.
 
-**Batin** - a B2B signal platform for trading firms, built around a methodology I call Trap Score. Runs on a Docker stack (FastAPI, TimescaleDB, Redis) and sits on client-provided data infra. 
+**[The Repo Exchange](https://github.com/zakiaminn/TheRepoExchange)**: GitHub repos trade like stocks, priced hourly from public activity by one published formula that's written in three languages and tested against the same fixtures.
+
+**[Batin](https://www.zakiamin.com/batin/)**: an options order-flow engine, tested on 4.25 billion trades under pre-registered rules. Twelve analyses found no usable edge. A second locked test reads in 2028.
 
 ## Stack
 
-Next.js, TypeScript, Node/Express, Python, PostgreSQL, Docker, FastAPI
+Python, TypeScript, SQL, Next.js, Node/Express, FastAPI, PostgreSQL, PostGIS, TimescaleDB, Docker, GitHub Actions
 
 ## Background
 
-International student from Saudi Arabia. Moved from Dammam, KSA to Oakville, ON to pursue specialization in Data Analytics and Software Engineering.
+International student from Saudi Arabia. Moved from Dammam to Oakville, ON to study data analytics and software engineering.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-FFD700?style=flat-square&labelColor=000000)](https://www.linkedin.com/in/zakiamin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-DCEC3A?style=flat-square&labelColor=0B0B08)](https://www.linkedin.com/in/zakiamin/)
 
 </div>
