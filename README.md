@@ -23,10 +23,11 @@ Python, TypeScript, SQL, Next.js, Node/Express, FastAPI, PostgreSQL, PostGIS, Ti
 
 ## Let's talk about me
 
-I'm an international student coming from Saudi Arabia, and recently been monkeying around Oakville. Been taking up some rock-climbing to figure out the climb, much like figuring out a problem in a CS.
+I'm an international student coming from Saudi Arabia, and recently been monkeying around Oakville. Been taking up some rock-climbing to figure out the climb, much like figuring out a problem in CS.
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-DCEC3A?style=flat-square&labelColor=0B0B08)](https://www.linkedin.com/in/zakiamin/)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-DCEC3A?style=flat-square&labelColor=0B0B08)](https://buymeacoffee.com/zakiaminn)
 
 </div>
