@@ -1,15 +1,19 @@
 <div align="center">
 
-# Hey-o it's Zaki (zaa-key)
+<a href="https://zakiaminn.github.io/BetterNotchOut/"><img src="https://raw.githubusercontent.com/zakiaminn/zakiaminn/output/notch.svg" width="100%" alt="A MacBook notch opening to show a year of GitHub contributions"></a>
 
+# Hey-o it's Zaki (zaa&#8209;key)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-zakiamin.com-DCEC3A?style=for-the-badge&labelColor=0B0B08)](https://www.zakiamin.com/)
-[![ZoneDocket](https://img.shields.io/badge/ZoneDocket-Visit_site-DCEC3A?style=for-the-badge&labelColor=0B0B08)](https://www.zonedocket.com/)
-[![The Repo Exchange](https://img.shields.io/badge/The_Repo_Exchange-Visit_site-DCEC3A?style=for-the-badge&labelColor=0B0B08)](https://therepo.exchange/)
+[![BetterNotchOut](https://img.shields.io/badge/BetterNotchOut-App-DCEC3A?style=for-the-badge&labelColor=0B0B08)](https://zakiaminn.github.io/BetterNotchOut/)
+[![ZoneDocket](https://img.shields.io/badge/ZoneDocket-Site-DCEC3A?style=for-the-badge&labelColor=0B0B08)](https://www.zonedocket.com/)
+[![The Repo Exchange](https://img.shields.io/badge/The_Repo_Exchange-Site-DCEC3A?style=for-the-badge&labelColor=0B0B08)](https://therepo.exchange/)
 
 </div>
 
 ## Current Ventures (definitely haven't forgotten about them)
+
+**[BetterNotchOut](https://github.com/zakiaminn/BetterNotchOut)**: a free, open-source Mac app that opens your notch into music, calendar, clipboard history, files and timers. Native Swift, first beta.
 
 **[ZoneDocket](https://www.zonedocket.com/)**: every planning hearing near your work, in one Monday email. It reads planning agendas from five GTA towns into one schema.
 
@@ -19,11 +23,11 @@
 
 ## Favourite Stack at the moment
 
-Python, TypeScript, SQL, Next.js, Node/Express, FastAPI, PostgreSQL, PostGIS, TimescaleDB, Docker, GitHub Actions
+Python, TypeScript, Swift, SQL, Next.js, Node/Express, FastAPI, SwiftUI, PostgreSQL, PostGIS, TimescaleDB, Docker, GitHub Actions
 
 ## Let's talk about me
 
-I'm an international student coming from Saudi Arabia, and recently been monkeying around Oakville. Been taking up some rock-climbing to figure out the climb, much like figuring out a problem in CS.
+I'm an international student coming from Saudi Arabia, and recently been monkeying around Oakville. Been taking up some bouldering to figure out the climb, much like figuring out a problem in CS. Off the wall it's music and games: I've built [an LED panel that spins Spotify like a record](https://github.com/zakiaminn/SpotifyVinylCode) and [a tower defense game](https://github.com/zakiaminn/Wallbreak).
 
 <div align="center">
 
