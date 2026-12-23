@@ -1,0 +1,40 @@
+name: Draw the notch
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # daily, early morning in Oakville
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["notch/**", ".github/workflows/notch.yml"]
+
+permissions:
+  contents: write
+
+concurrency: notch
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw it
+        run: python3 notch/draw.py notch.svg
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      # The drawing lives alone on the output branch, replaced each time,
+      # so the daily update never adds commits to main.
+      - name: Publish it
+        run: |
+          blob=$(git hash-object -w notch.svg)
+          tree=$(printf '100644 blob %s\tnotch.svg\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" -m "The notch, $(date -u +%F)")
+          git push --force origin "$commit:refs/heads/output"
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
